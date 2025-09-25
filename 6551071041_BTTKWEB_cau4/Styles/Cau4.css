@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h2 {
+    color: red;
+    text-align: center;
+}
+
+h3 {
+    color: black;
+    font-weight: normal;
+}
+
+ol{
+    font-size: 18px;
+    color: blue;
+    margin-left: 40px;
+}
+
+p {
+    font-size: 16px;
+}
+
+.contact {
+    text-align: center;
+    font-style: italic;
+}

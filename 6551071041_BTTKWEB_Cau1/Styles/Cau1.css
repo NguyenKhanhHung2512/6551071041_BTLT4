@@ -1,0 +1,25 @@
+body{
+    font-family:Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+}
+.header{
+    background-color: pink;
+    font-size: 24px;
+    font-weight: bolder;
+    width: 100%;
+}
+.content{
+    width: 100%;
+    margin-top: 20px;
+    background-color: lightyellow;
+}
+.blue{
+    color: blue;
+}
+.pink{
+    color: pink;
+}
+.green{
+    color: green;
+}

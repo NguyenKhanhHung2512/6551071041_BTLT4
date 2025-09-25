@@ -1,0 +1,30 @@
+body{
+    font-family:Arial, sans-serif ;
+    padding: 0;
+    margin: 10px;
+}
+.header{
+    text-align: center;
+    color: green;
+    font-size: 200%;
+}
+subject {
+    margin: 10px 0;
+}
+
+.subject b {
+    color: black;
+}
+
+.chemistry {
+    color: red;
+}
+
+.math {
+    color: red;
+}
+pre {
+    background: white;
+    padding: 10px;
+    border: 1px dotted lightgray;
+}
