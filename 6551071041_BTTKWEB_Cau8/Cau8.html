@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Phiếu đăng ký</title>
+  <link rel="stylesheet" href="Styles/Cau8.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Phiếu đăng ký tham gia chương trình khuyến mãi</h2>
+
+    <form action="#result" method="get">
+      <label>Họ và tên</label>
+      <input type="text" name="hoten" value="Nguyễn Ngọc Quỳnh Nga" required>
+
+      <label>Địa chỉ</label>
+      <input type="text" name="diachi" value="2Bia Hùng Vương, Q10" required>
+
+      <label>Điện thoại</label>
+      <input type="text" name="dienthoai" value="0909097506" required>
+
+      <label>Phái</label>
+      <div class="gender">
+        <input type="radio" name="phai" value="Nam"> Nam
+        <input type="radio" name="phai" value="Nữ" checked> Nữ
+      </div>
+
+      <label>Nghề nghiệp</label>
+      <select name="nghenghiep">
+        <option>Giáo viên</option>
+        <option>Bác sĩ</option>
+        <option>Kỹ sư</option>
+        <option>Sinh viên</option>
+      </select>
+
+      <label>Chọn sản phẩm tham gia</label>
+      <select name="sanpham">
+        <option>Kem đánh răng</option>
+        <option>Bột giặt</option>
+        <option selected>Dầu gội đầu</option>
+        <option>Sữa tắm</option>
+      </select>
+
+      <label>Số người dự đoán tham gia</label>
+      <input type="text" name="songuoi" value="250000" required>
+
+      <button type="submit" class="btn">Đồng ý</button>
+    </form>
+
+    <div class="success" id="result">
+      Bạn đã đăng ký thành công!!!
+    </div>
+  </div>
+</body>
+</html>

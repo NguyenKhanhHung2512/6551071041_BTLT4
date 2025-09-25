@@ -1,0 +1,62 @@
+body {
+  font-family: Arial, sans-serif;
+  background: white;
+}
+
+.form-container {
+  width: 450px;
+  margin: 30px auto;
+  padding: 15px;
+  border: 1px solid grey;     
+  background: lightgreen;        
+}
+
+h2 {
+  text-align: center;
+  color: green;            
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input[type="text"], select {
+  width: 100%;
+  padding: 5px;
+  margin-top: 5px;
+  border: 1px solid #aaa;
+  border-radius: 3px;
+}
+
+.gender {
+  margin-top: 5px;
+}
+
+.btn {
+  margin-top: 15px;
+  padding: 8px 20px;
+  background: lightgray;          
+  border: 1px solid gray;    
+}
+
+.btn:hover {
+  background: rgb(244, 188, 188);          
+}
+
+/* Thông báo ẩn mặc định */
+.success {
+  display: none;
+  margin-top: 15px;
+  padding: 10px;
+  text-align: center;
+  color: red;                
+  font-weight: bold;
+  border: 1px solid rgb(223, 203, 206);
+  background: white;
+}
+
+#result:target {
+  display: block;
+}

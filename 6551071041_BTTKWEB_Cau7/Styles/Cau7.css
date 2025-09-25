@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: lightgray; 
+}
+
+.login-box {
+  width: 300px;
+  margin: 100px auto;
+  border: 1px solid black;
+  background-color: lightblue; 
+  box-shadow: 2px 2px 5px grey; 
+}
+
+h2 {
+  text-align: center;
+  color: brown;
+  margin-bottom: 20px;
+}
+
+input[type="text"], 
+input[type="password"] {
+  width: 90%;
+  padding: 5px;
+  border: 1px solid black;
+}
+
+.btn {
+  background-color: lightgray; 
+  padding: 5px 10px;
+  border: 1px solid black; 
+  cursor: pointer;
+}
+
+.result {
+  text-align: center;
+  margin-top: 10px;
+  color: blue;
+  display: none; 
+}
+
+:target {
+  display: block;
+}

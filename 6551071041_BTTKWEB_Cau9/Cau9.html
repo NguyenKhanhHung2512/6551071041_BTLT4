@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đăng ký du lịch</title>
+  <link rel="stylesheet" href="Styles/Cau9.css">
+</head>
+<body>
+  <form class="form-container" action="#result" method="get">
+    <h2>Đăng ký du lịch</h2>
+    <table>
+      <tr>
+        <td>Họ và tên</td>
+        <td><input type="text" name="hoten" value="Phạm Ngọc Cẩm Đào"></td>
+      </tr>
+      <tr>
+        <td>Địa chỉ</td>
+        <td><input type="text" name="diachi" value="227 Nguyễn Văn Cừ"></td>
+      </tr>
+      <tr>
+        <td>Điện thoại</td>
+        <td><input type="text" name="dienthoai" value="8351056"></td>
+      </tr>
+      <tr>
+        <td>Khách Việt Nam</td>
+        <td><input type="checkbox" name="vn" checked></td>
+      </tr>
+      <tr>
+        <td>Chọn tour</td>
+        <td>
+          <select name="tour">
+            <option>Buôn mê thuột - Gia lai - Kontum</option>
+            <option>Đà Nẵng - Hội An</option>
+            <option>Nha Trang</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>Phương tiện</td>
+        <td>
+          <input type="radio" name="pt" value="maybay"> Máy bay
+          <input type="radio" name="pt" value="oto" checked> Xe ô tô
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2" class="sub-title">Số lượng đoàn khách</td>
+      </tr>
+      <tr>
+        <td>Người lớn</td>
+        <td><input type="text" name="nl" value="6"> 
+            Trẻ em <input type="text" name="te" value="4">
+        </td>
+      </tr>
+      <tr>
+        <td>Ghi chú thêm</td>
+        <td>
+          <select name="ghichu" size="2">
+            <option>Có 2 trẻ em dưới 6 tuổi</option>
+            <option>Có 2 người ăn chay</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2" style="text-align:center;">
+          <button type="submit" class="btn">Đồng ý</button>
+        </td>
+      </tr>
+    </table>
+
+    <p class="success" id="result">Bạn đã đăng ký thành công!!!</p>
+  </form>
+</body>
+</html>
